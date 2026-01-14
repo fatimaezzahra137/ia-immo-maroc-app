@@ -1,0 +1,13 @@
+# --- Dossier Environnement Virtuel (Très important) ---
+venv/
+.venv/
+env/
+
+# --- Fichiers temporaires Python ---
+__pycache__/
+*.py[cod]
+
+# --- IDE et Système ---
+.vscode/
+.DS_Store
+Thumbs.db
